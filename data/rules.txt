@@ -1,0 +1,46 @@
+PRA / COREP Reporting Guidance (Prototype Extract)
+
+1. Common Equity Tier 1 (CET1) Capital
+
+Common Equity Tier 1 capital represents the highest quality of regulatory capital. CET1 capital typically includes ordinary share capital, retained earnings, accumulated other comprehensive income, and other disclosed reserves. Regulatory deductions may apply depending on the reporting scenario.
+
+For COREP reporting purposes, CET1 capital must be reported separately and clearly identified in the Own Funds template.
+
+Reference: PRA Rulebook – Own Funds, Article OF1.
+
+
+2. Additional Tier 1 (AT1) Capital
+
+Additional Tier 1 capital consists of eligible capital instruments that are subordinated, perpetual in nature, and capable of absorbing losses. AT1 instruments must meet regulatory eligibility criteria before inclusion in own funds.
+
+AT1 capital shall be reported as a separate component in the COREP Own Funds template.
+
+Reference: PRA Rulebook – Own Funds, Article OF2.
+
+
+3. Tier 2 Capital
+
+Tier 2 capital includes subordinated debt and other eligible instruments that provide loss absorption in the event of winding-up. Tier 2 instruments must satisfy regulatory requirements regarding maturity and subordination.
+
+Tier 2 capital is reported separately from CET1 and AT1 in COREP reporting.
+
+Reference: PRA Rulebook – Own Funds, Article OF3.
+
+
+4. Total Own Funds Calculation
+
+Total Own Funds shall equal the sum of:
+- Common Equity Tier 1 capital (CET1)
+- Additional Tier 1 capital (AT1)
+- Tier 2 capital
+
+Total Own Funds = CET1 + AT1 + Tier 2
+
+If any component is missing, the reporting institution must indicate that the value is unavailable or not applicable.
+
+Reference: COREP Instructions – Own Funds Template C01.00.
+
+
+5. Reporting Principle
+
+Each populated COREP field must be supported by a regulatory reference. The reporting process must provide traceability between the populated field and the rule or instruction used to justify the value.
